@@ -1,0 +1,65 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: cadetblue;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.from-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 24px;
+}
+.sub-container {
+  background-color: rgba(0, 0, 0, 0.697);
+  padding: 20px 48px;
+  border-radius: 8px;
+}
+.title {
+  margin-bottom: 20px;
+  color: white;
+}
+.sub-container input {
+  padding: 20px;
+}
+.skills-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 600px;
+  cursor: pointer;
+}
+.skills {
+  background-color: white;
+  padding: 6px 8px;
+  border-radius: 8px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+.skills input {
+  display: none;
+}
+.skills label {
+  margin-left: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.show-skills-container {
+  background-color: rgba(0, 0, 0, 0.697);
+  color: white;
+  padding: 10px 20px;
+  max-width: 700px;
+  width: 100%;
+  border-radius: 4px;
+  padding: 20px 48px;
+}
+.show-skills-container h2 {
+  margin-bottom: 20px;
+}
